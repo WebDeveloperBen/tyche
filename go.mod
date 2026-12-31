@@ -6,7 +6,7 @@ toolchain go1.26.10
 
 require (
 	github.com/alecthomas/kong v1.15.0
-	github.com/andybalholm/brotli v1.2.1
+	github.com/andybalholm/brotli v1.2.7
 	github.com/google/uuid v1.6.0
 	golang.org/x/tools v0.47.0
 )
